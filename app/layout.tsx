@@ -8,8 +8,8 @@ const spaceGrotesk = Space_Grotesk({ subsets: ['latin'], variable: '--font-space
 const jetbrains = JetBrains_Mono({ subsets: ['latin'], variable: '--font-jetbrains' })
 
 export const metadata: Metadata = {
-  title: 'GPO Control Plane',
-  description: 'GitOps Platform Orchestrator control plane for production deployments.',
+  title: 'GPO — Production, made legible.',
+  description: 'A production operating system for declarative infrastructure, policy, traffic, and health.',
   generator: 'GPO',
 }
 

@@ -1,5 +1,5 @@
-import ControlPlane from '@/components/dashboard/control-plane'
+import GPOExperience from '@/components/gpo/gpo-experience'
 
 export default function Page() {
-  return <ControlPlane />
+  return <GPOExperience />
 }
